@@ -1,0 +1,1 @@
+DELETE FROM public_holidays_2026;

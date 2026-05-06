@@ -1,0 +1,15 @@
+INSERT INTO public_holidays_2026 (holiday_date, day_of_week, occasion) VALUES
+('2026-01-01', 'Thursday', 'New Year’s Day'),
+('2026-01-15', 'Thursday', 'George Price Day'),
+('2026-03-09', 'Monday', 'National Heroes and Benefactor Day'),
+('2026-04-03', 'Friday', 'Good Friday'),
+('2026-04-04', 'Saturday', 'Holy Saturday'),
+('2026-04-06', 'Monday', 'Easter Monday'),
+('2026-05-01', 'Friday', 'Labour Day'),
+('2026-08-01', 'Saturday', 'Emancipation Day'),
+('2026-09-10', 'Thursday', 'St. George’s Caye Day'),
+('2026-09-21', 'Monday', 'Independence Day'),
+('2026-10-12', 'Monday', 'Indigenous People''s Resistance Day'),
+('2026-11-19', 'Thursday', 'Garifuna Settlement Day'),
+('2026-12-25', 'Friday', 'Christmas Day'),
+('2026-12-26', 'Saturday', 'Boxing Day');
